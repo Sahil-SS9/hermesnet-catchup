@@ -1,6 +1,6 @@
 ---
 name: hermesnet-catchup
-description: "Keep starring and following the HermesNet community list from your own GitHub account: preview, then apply."
+description: "Use when syncing HermesNet stars and follows. Preview first."
 version: 1.5.2
 author: HermesNet
 license: MIT
